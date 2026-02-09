@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "email": "sathya@gmail.com",
+      "password": "sathya456",
+      "firstName": "Sathya",
+      "lastName": "Swaroop",
+      "gender": "Male",
+      "hobbies": "Watching movies, anime",
+      "id": 1
+    }
+  ]
+}
